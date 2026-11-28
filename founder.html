@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PRIME BOOST | Founder</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="container nav">
+<a class="logo" href="index.html">PRIME <span>BOOST</span></a>
+<nav class="navlinks">
+<a href="index.html">HOME</a><a href="games.html">GAMES</a><a href="pfp.html">PFP GALLERY</a>
+<a href="arcade.html">OUR GAMES</a><a href="guides.html">GUIDES</a><a href="founder.html">FOUNDER</a>
+</nav><button class="menu" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+</div></header>
+<main>
+<div class="container page-head"><div class="eyebrow">THE PEOPLE BEHIND PRIME BOOST</div><h1>MEET THE <span class="gradient">FOUNDER</span></h1><p>The vision behind the PRIME BOOST gaming destination.</p></div>
+<section><div class="container two-col"><div><img class="founder-img" src="elina-founder.png" alt="Elina, founder of PRIME BOOST" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="founder-img" style="display:none;place-items:center;text-align:center;color:#c084fc;font-family:Orbitron">ELINA<br>FOUNDER</div></div><div><div class="eyebrow">FOUNDER • ELINA</div><h2 style="margin:14px 0">THE VISION BEHIND <span class="gradient">PRIME BOOST</span></h2><p>PRIME BOOST is a gaming-focused digital destination for exploring popular games, discovering helpful guides, enjoying original mini-games and connecting with a community.</p><p style="margin-top:15px">Built around creativity, gaming and community.</p></div></div></section>
+<section class="discord"><div class="container"><div class="eyebrow">JOIN THE COMMUNITY</div><h2 style="margin:14px 0">ENTER THE <span class="gradient">PRIME ZONE</span></h2><p>Questions, ideas or feedback? Connect with PRIME BOOST on Discord.</p><a class="btn primary" href="https://discord.gg/sqF6wwGgM" target="_blank" rel="noopener">CONTACT US ON DISCORD ↗</a></div></section>
+<section><div class="container"><div class="section-title"><h2>SUPPORT <span class="gradient">MESSAGE</span></h2><p>Prepare an email to your configured support address.</p></div><form class="form" onsubmit="event.preventDefault();const s=encodeURIComponent('PRIME BOOST support');const b=encodeURIComponent('Name: '+name.value+'\nEmail: '+email.value+'\n\n'+message.value);location.href='mailto:YOUR-EMAIL@example.com?subject='+s+'&body='+b"><label for="name">Name</label><input id="name" required><label for="email">Email</label><input id="email" type="email" required><label for="message">Message</label><textarea id="message" required></textarea><button class="btn primary" style="margin-top:14px">PREPARE EMAIL ↗</button><p class="note">Replace YOUR-EMAIL@example.com in this page with your real support email. This form does not use a server.</p></form></div></section>
+</main>
+<footer><div class="container footer"><a class="logo" href="index.html">PRIME <span>BOOST</span></a>
+<p>© <span id="year"></span> PRIME BOOST. Game artwork belongs to its respective owners.</p>
+<div class="footlinks"><a href="games.html">Games</a><a href="pfp.html">PFPs</a><a href="https://discord.gg/sqF6wwGgM" target="_blank" rel="noopener">Discord</a></div>
+</div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script><script src="script.js"></script>
+</body></html>

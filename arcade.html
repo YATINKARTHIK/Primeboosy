@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PRIME BOOST | Our Games</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="container nav">
+<a class="logo" href="index.html">PRIME <span>BOOST</span></a>
+<nav class="navlinks">
+<a href="index.html">HOME</a><a href="games.html">GAMES</a><a href="pfp.html">PFP GALLERY</a>
+<a href="arcade.html">OUR GAMES</a><a href="guides.html">GUIDES</a><a href="founder.html">FOUNDER</a>
+</nav><button class="menu" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+</div></header>
+<main>
+<div class="container page-head"><div class="eyebrow">EXCLUSIVE PRIME BOOST ARCADE</div><h1>OUR <span class="gradient">ORIGINAL GAMES</span></h1><p>Three mini-games built into this website. No downloads needed.</p></div>
+<section><div class="container">
+<div class="gamebox"><span class="tag">PB ORIGINAL 001</span><h2>NEON OVERDRIVE</h2><p>Wait for the panel to turn green, then click as quickly as possible.</p><div class="reaction" id="reactionArea" onclick="reactionClick()">PRESS START TO BEGIN</div><div class="status" id="reactionStatus">Your best score will be saved on this device.</div><button class="bigbtn" onclick="startReaction()">START CHALLENGE</button></div>
+<div class="gamebox"><span class="tag">PB ORIGINAL 002</span><h2>CYBER RECALL</h2><p>Watch the glowing tile sequence and repeat it in the same order.</p><div class="status" id="memoryStatus">Press start to begin.</div><div class="tiles"><button class="tile" id="tile0" onclick="memoryPress(0)">+</button><button class="tile" id="tile1" onclick="memoryPress(1)">+</button><button class="tile" id="tile2" onclick="memoryPress(2)">+</button><button class="tile" id="tile3" onclick="memoryPress(3)">+</button><button class="tile" id="tile4" onclick="memoryPress(4)">+</button><button class="tile" id="tile5" onclick="memoryPress(5)">+</button><button class="tile" id="tile6" onclick="memoryPress(6)">+</button><button class="tile" id="tile7" onclick="memoryPress(7)">+</button><button class="tile" id="tile8" onclick="memoryPress(8)">+</button></div><button class="bigbtn" onclick="memoryStart()">START SEQUENCE</button></div>
+<div class="gamebox"><span class="tag">PB ORIGINAL 003</span><h2>GLITCH GRID</h2><p>Two players take turns. Get three symbols in a row to win.</p><div class="status" id="gridStatus">PLAYER X TURN</div><div class="board"><button class="square" id="sq0" onclick="gridMove(0)"></button><button class="square" id="sq1" onclick="gridMove(1)"></button><button class="square" id="sq2" onclick="gridMove(2)"></button><button class="square" id="sq3" onclick="gridMove(3)"></button><button class="square" id="sq4" onclick="gridMove(4)"></button><button class="square" id="sq5" onclick="gridMove(5)"></button><button class="square" id="sq6" onclick="gridMove(6)"></button><button class="square" id="sq7" onclick="gridMove(7)"></button><button class="square" id="sq8" onclick="gridMove(8)"></button></div><button class="bigbtn" onclick="resetGrid()">RESTART MATCH</button></div>
+</div></section></main>
+<footer><div class="container footer"><a class="logo" href="index.html">PRIME <span>BOOST</span></a>
+<p>© <span id="year"></span> PRIME BOOST. Game artwork belongs to its respective owners.</p>
+<div class="footlinks"><a href="games.html">Games</a><a href="pfp.html">PFPs</a><a href="https://discord.gg/sqF6wwGgM" target="_blank" rel="noopener">Discord</a></div>
+</div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script><script src="script.js"></script>
+</body></html>
